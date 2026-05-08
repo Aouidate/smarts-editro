@@ -9,6 +9,7 @@
 - Core workflow with side-by-side **original** and **modified** input
 - Input as SMARTS or SMILES (usable fallback while visual drawer is not embedded yet)
 - SMARTS parsing + structure rendering for valid input
+- Optional atom query labels directly on rendered structures for SMARTS mode
 - Clear validation feedback for invalid SMARTS/SMILES
 - Extracted SMARTS and SMILES panels
 - Atom diagnostics table with:
@@ -19,6 +20,7 @@
   - implicit hydrogens
   - formal charge
   - aromatic flag
+- atom-level SMARTS query editor to update constraints (atomic number, H count, degree, valence, charge, aromatic/aliphatic, chirality) and regenerate modified SMARTS
 - Small editor abstraction (`smarts_editro/editor_bridge.py`) where a future Ketcher/JSME payload can plug in
 
 ## Project layout
