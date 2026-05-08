@@ -53,7 +53,7 @@ def atom_diagnostics(mol: Chem.Mol) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
     for atom in mol.GetAtoms():
         try:
-            explicit_valence = atom.GetValence(Chem.ValenceType.EXPLICIT)
+            explicit_valence = atom.GetExplicitValence()
         except Exception:
             explicit_valence = -1
 
